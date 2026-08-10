@@ -40,13 +40,13 @@ el conocimiento y la innovación»* (ITM, 187 páginas):
 Dashboard SPA para el Departamento de Admisiones del ITM: análisis del embudo
 inscritos → admitidos → matriculados (2021-2026), exportación a XLSX/PPTX/PDF,
 asistente de IA multi-proveedor y campañas masivas de correo.
-**En vivo:** https://dashboardadmisionesthinking.web.app
+*(Herramienta interna del ITM — demo bajo solicitud.)*
 
 ### 🗺️ ITM Proximidad 2026-2
 App web que cruza estados de admisión con cercanía geográfica a colegios y sedes:
 mapa Leaflet, segmentación a 2 km, recomendación de reasignación y checklist de
 gestión de llamadas con trazabilidad.
-**En vivo:** https://proyecto-barrio-82366.web.app
+*(Herramienta interna del ITM — demo bajo solicitud.)*
 
 ### 🤖 CorreoBot Pro
 Automatización del correo institucional con IA: respuestas inteligentes, agrupación

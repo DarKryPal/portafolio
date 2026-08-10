@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juan Ospina · Desarrollador Fullstack</title>
+  <meta name="description" content="Portafolio de Juan Ospina — desarrollador web fullstack. Landing académicas, chatbots con IA, Firebase y más." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="nav__logo">JuanO<span>.</span></a>
+      <nav class="nav__links" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="hero__eyebrow">Hola, soy</p>
+          <h1>Juan Ospina</h1>
+          <p class="hero__role">Desarrollador web <strong>fullstack</strong></p>
+          <p class="hero__desc">
+            Construyo páginas y aplicaciones web completas: diseño, frontend, backend
+            e integraciones con IA. Último proyecto: una landing académica con
+            chatbot experto, Firebase y visor de PDFs.
+          </p>
+          <div class="hero__actions">
+            <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+            <a href="#contacto" class="btn btn--ghost">Contáctame</a>
+          </div>
+        </div>
+        <div class="hero__card" aria-hidden="true">
+          <div class="hero__card-top">
+            <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+          </div>
+          <pre class="hero__code"><code><span class="c-muted">// Hola mundo 👋</span>
+const <span class="c-key">juan</span> = {
+  rol: <span class="c-str">'fullstack'</span>,
+  stack: [<span class="c-str">'Node'</span>, <span class="c-str">'Express'</span>, <span class="c-str">'Firebase'</span>],
+  ia: <span class="c-bool">true</span>,
+  <span class="c-key">disponible</span>: <span class="c-fn">()</span> =&gt; <span class="c-str">'¡Sí!'</span>
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="section">
+      <div class="container">
+        <p class="section__tag">Servicios</p>
+        <h2 class="section__title">En qué puedo ayudarte</h2>
+        <div class="grid grid--3">
+          <article class="card">
+            <span class="card__icon">🌐</span>
+            <h3>Páginas y landings</h3>
+            <p>Sitios web responsivos con diseño cuidado: portafolios, landing de productos, páginas para negocios.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon">⚙️</span>
+            <h3>Backend y APIs</h3>
+            <p>Servidores con Node.js y Express, APIs REST, streaming y consumo de servicios externos.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon">🤖</span>
+            <h3>Chatbots e IA</h3>
+            <p>Asistentes conectados a modelos como DeepSeek con contexto propio: documentos, libros, tu negocio.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon">☁️</span>
+            <h3>Firebase y deploy</h3>
+            <p>Autenticación, bases de datos Firestore, Storage, reglas de seguridad y despliegue en la nube.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon">📄</span>
+            <h3>Procesamiento de PDFs</h3>
+            <p>Extracción de texto, índices y visores web de documentos con PDF.js.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon">🔍</span>
+            <h3>Búsqueda en contenido</h3>
+            <p>Búsqueda sobre documentos y corpus con algoritmos como BM25 y resultados agrupados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="section section--alt">
+      <div class="container">
+        <p class="section__tag">Proyectos</p>
+        <h2 class="section__title">Algunos de mis trabajos</h2>
+        <div class="grid grid--2">
+          <article class="project">
+            <div class="project__preview">
+              <span class="project__preview-tag">Destacado</span>
+              <div class="project__preview-art">📖</div>
+            </div>
+            <div class="project__body">
+              <h3>Landing del libro TKI</h3>
+              <p>
+                Landing académica del libro «La gestión estratégica de la tecnología, el conocimiento
+                y la innovación» (ITM): chatbot experto con DeepSeek que cita el libro, visor de PDFs,
+                quiz, glosario, diagramas interactivos y portal de usuarios con Firebase.
+              </p>
+              <ul class="project__tech">
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>DeepSeek API</li>
+                <li>BM25</li>
+                <li>Firebase</li>
+                <li>PDF.js</li>
+                <li>HTML/CSS/JS</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--sm" href="#contacto" title="Pide el enlace del demo">Ver demo</a>
+                <a class="btn btn--sm btn--ghost" href="https://github.com/juanospina" title="Enlace al repositorio">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__preview">
+              <div class="project__preview-art">🚀</div>
+            </div>
+            <div class="project__body">
+              <h3>Tu próximo proyecto</h3>
+              <p>
+                ¿Tienes una idea, un negocio o un contenido que necesita presencia en la web?
+                Puedo construirla contigo: desde una landing hasta una aplicación completa con usuarios y datos.
+              </p>
+              <ul class="project__tech">
+                <li>¿Tu idea?</li>
+                <li>¿Tu contenido?</li>
+                <li>¿Tu negocio?</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--sm btn--primary" href="#contacto">Hablemos</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre" class="section">
+      <div class="container sobre">
+        <div class="sobre__avatar" aria-hidden="true">JO</div>
+        <div class="sobre__text">
+          <p class="section__tag">Sobre mí</p>
+          <h2 class="section__title">Desarrollo web con atención al detalle</h2>
+          <p>
+            Me enfoco en proyectos completos y funcionales, no solo en "páginas bonitas".
+            Diseño y construyo la experiencia, el backend y las integraciones, y cuido detalles
+            como la seguridad (las claves nunca van al navegador), el rendimiento y la usabilidad.
+          </p>
+          <ul class="sobre__list">
+            <li><strong>Backend:</strong> Node.js, Express, APIs REST, SSE</li>
+            <li><strong>Frontend:</strong> HTML, CSS, JavaScript (responsive)</li>
+            <li><strong>Nube:</strong> Firebase (Auth, Firestore, Storage, Functions, Hosting)</li>
+            <li><strong>IA:</strong> integración con DeepSeek y modelos por API</li>
+            <li><strong>Extras:</strong> PDF.js, búsqueda BM25, extracción de PDFs</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section section--alt">
+      <div class="container contacto">
+        <p class="section__tag">Contacto</p>
+        <h2 class="section__title">¿Trabajamos juntos?</h2>
+        <p class="contacto__desc">
+          Cuéntame tu idea o proyecto y te respondo a la brevedad. También puedes escribirme directo.
+        </p>
+        <div class="contacto__actions">
+          <a class="btn btn--primary" href="mailto:juanospina@example.com">✉️ juanospina@example.com</a>
+          <a class="btn btn--ghost" href="https://github.com/juanospina">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="anio"></span> Juan Ospina · Hecho con HTML, CSS y JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

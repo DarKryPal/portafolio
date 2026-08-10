@@ -1,0 +1,14 @@
+﻿node_modules/
+.env
+data/raw/
+data/limpio/
+*.log
+.npm-cache/
+functions/runtime/
+functions/node_modules/
+
+# PDFs del libro (grandes; se sirven desde Firebase)
+*.pdf
+
+# Firebase local
+.firebase/

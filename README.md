@@ -12,14 +12,14 @@ y bien terminados, no solo en prototipos.
 
 | Área | Tecnologías |
 |---|---|
-| Backend | Node.js, Express, APIs REST, SSE (streaming) |
-| Frontend | HTML, CSS, JavaScript (responsive) |
+| Backend | Node.js, Express, APIs REST, SSE (streaming), Cloud Functions |
+| Frontend | HTML, CSS, JavaScript, TypeScript (responsive) |
 | Nube | Firebase: Auth, Firestore, Storage, Functions, Hosting |
-| IA | DeepSeek API y modelos por API (chatbots con contexto propio) |
-| Documentos | PDF.js, extracción de texto e índices desde PDFs |
-| Búsqueda | BM25, agrupación de resultados |
+| IA | DeepSeek, OpenCode Go y modelos por API (chatbots con contexto propio) |
+| Python | Tkinter, PySide6, pandas, automatización |
+| Datos y mapas | Chart.js, Leaflet, geocodificación, BM25 |
 
-## 📌 Proyecto destacado
+## 📌 Proyectos reales (ITM)
 
 ### 📖 Landing interactiva del libro TKI
 Landing académica construida desde el libro *«La gestión estratégica de la tecnología,
@@ -33,12 +33,29 @@ el conocimiento y la innovación»* (ITM, 187 páginas):
 - **Portal de usuarios con Firebase**: registro (Google/correo), perfil, progreso
   sincronizado, biblioteca personal, talleres y comunidades.
 - **Credenciales seguras**: la API key vive solo en el servidor, nunca llega al navegador.
-- Extras: infografías y presentaciones generadas por IA (descargables), quiz con
-  retroalimentación citada, glosario de 59 términos, diagramas interactivos SVG y diseño
-  totalmente responsive.
 
-**Tecnologías:** Node.js · Express · DeepSeek API · BM25 · Firebase (Auth, Firestore,
-Storage, Functions, Hosting) · PDF.js · HTML/CSS/JS
+**Tecnologías:** Node.js · Express · DeepSeek API · BM25 · Firebase · PDF.js · HTML/CSS/JS
+
+### 📊 ThinkAdmisiones — Dashboard de Admisiones
+Dashboard SPA para el Departamento de Admisiones del ITM: análisis del embudo
+inscritos → admitidos → matriculados (2021-2026), exportación a XLSX/PPTX/PDF,
+asistente de IA multi-proveedor y campañas masivas de correo.
+**En vivo:** https://dashboardadmisionesthinking.web.app
+
+### 🗺️ ITM Proximidad 2026-2
+App web que cruza estados de admisión con cercanía geográfica a colegios y sedes:
+mapa Leaflet, segmentación a 2 km, recomendación de reasignación y checklist de
+gestión de llamadas con trazabilidad.
+**En vivo:** https://proyecto-barrio-82366.web.app
+
+### 🤖 CorreoBot Pro
+Automatización del correo institucional con IA: respuestas inteligentes, agrupación
+semántica de correos, limpieza de bandeja y seguridad (dry-run, listas blancas, auditoría).
+
+### 🎓 Visor de Verificación de Grados
+Herramienta de escritorio (Windows) para auditoría de grados académicos: cruza
+historias académicas, detecta inconsistencias y genera reportes — usada en la
+ceremonia de grados de julio 2026.
 
 ---
 

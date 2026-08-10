@@ -31,8 +31,9 @@
           <p class="hero__role">Desarrollador web <strong>fullstack</strong></p>
           <p class="hero__desc">
             Construyo páginas y aplicaciones web completas: diseño, frontend, backend
-            e integraciones con IA. Último proyecto: una landing académica con
-            chatbot experto, Firebase y visor de PDFs.
+            e integraciones con IA. He desarrollado proyectos reales para el ITM:
+            dashboards de admisiones, mapas territoriales, chatbots con contexto y
+            herramientas de automatización.
           </p>
           <div class="hero__actions">
             <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
@@ -98,7 +99,7 @@ const <span class="c-key">juan</span> = {
     <section id="proyectos" class="section section--alt">
       <div class="container">
         <p class="section__tag">Proyectos</p>
-        <h2 class="section__title">Algunos de mis trabajos</h2>
+        <h2 class="section__title">Proyectos reales · ITM</h2>
         <div class="grid grid--2">
           <article class="project">
             <div class="project__preview">
@@ -124,6 +125,107 @@ const <span class="c-key">juan</span> = {
               <div class="project__links">
                 <a class="btn btn--sm" href="#contacto" title="Pide el enlace del demo">Ver demo</a>
                 <a class="btn btn--sm btn--ghost" href="https://github.com/DarKryPal/portafolio" title="Enlace al repositorio">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__preview">
+              <span class="project__preview-tag">ITM</span>
+              <div class="project__preview-art">📊</div>
+            </div>
+            <div class="project__body">
+              <h3>ThinkAdmisiones · Dashboard de Admisiones</h3>
+              <p>
+                Dashboard SPA para el Departamento de Admisiones del ITM: análisis del embudo
+                inscritos → admitidos → matriculados (2021-2026), exportación a XLSX/PPTX/PDF,
+                asistente de IA multi-proveedor y campañas masivas de correo para matrícula.
+              </p>
+              <ul class="project__tech">
+                <li>Firebase Hosting</li>
+                <li>Chart.js</li>
+                <li>JavaScript</li>
+                <li>Cloud Functions</li>
+                <li>IA multi-proveedor</li>
+                <li>Offline-first (PWA)</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--sm btn--primary" href="https://dashboardadmisionesthinking.web.app" title="Dashboard en producción">Demo en vivo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__preview">
+              <span class="project__preview-tag">ITM</span>
+              <div class="project__preview-art">🗺️</div>
+            </div>
+            <div class="project__body">
+              <h3>ITM Proximidad 2026-2</h3>
+              <p>
+                Aplicación web para Admisiones ITM que cruza estados de admisión con la cercanía
+                geográfica a colegios y sedes: mapa con Leaflet, segmentación a 2 km, recomendación
+                de reasignación y checklist de gestión de llamadas con trazabilidad.
+              </p>
+              <ul class="project__tech">
+                <li>TypeScript</li>
+                <li>Leaflet</li>
+                <li>Firebase Hosting</li>
+                <li>Cloud Functions</li>
+                <li>Geocodificación</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--sm btn--primary" href="https://proyecto-barrio-82366.web.app" title="App en producción">Demo en vivo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__preview">
+              <span class="project__preview-tag">ITM</span>
+              <div class="project__preview-art">🤖</div>
+            </div>
+            <div class="project__body">
+              <h3>CorreoBot Pro</h3>
+              <p>
+                Automatización del correo institucional con IA: respuestas inteligentes (borradores
+                con OpenCode Go), agrupación semántica de correos similares, limpieza de bandeja con
+                filtros avanzados y seguridad (modo dry-run, listas blancas y auditoría completa).
+              </p>
+              <ul class="project__tech">
+                <li>Python</li>
+                <li>PySide6 (GUI)</li>
+                <li>Microsoft Graph API</li>
+                <li>IA / LLM</li>
+                <li>Clustering semántico</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--sm" href="#contacto" title="Herramienta interna del ITM">Solicitar demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project__preview">
+              <span class="project__preview-tag">ITM</span>
+              <div class="project__preview-art">🎓</div>
+            </div>
+            <div class="project__body">
+              <h3>Visor de Verificación de Grados</h3>
+              <p>
+                Herramienta de escritorio (Windows) para la auditoría de grados académicos del ITM:
+                cruza historias académicas, detecta inconsistencias, genera reportes de auditoría
+                por lotes y exporta resultados — usada en el proceso de grados de julio 2026.
+              </p>
+              <ul class="project__tech">
+                <li>Python</li>
+                <li>Tkinter</li>
+                <li>pandas / openpyxl</li>
+                <li>pdfplumber</li>
+                <li>Compilado .exe</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--sm" href="#contacto" title="Herramienta interna del ITM">Solicitar demo</a>
               </div>
             </div>
           </article>
@@ -160,16 +262,20 @@ const <span class="c-key">juan</span> = {
           <p class="section__tag">Sobre mí</p>
           <h2 class="section__title">Desarrollo web con atención al detalle</h2>
           <p>
-            Me enfoco en proyectos completos y funcionales, no solo en "páginas bonitas".
-            Diseño y construyo la experiencia, el backend y las integraciones, y cuido detalles
-            como la seguridad (las claves nunca van al navegador), el rendimiento y la usabilidad.
+            Desarrollador fullstack con experiencia en proyectos reales para la
+            Institución Universitaria ITM: dashboards de análisis de admisiones, mapas
+            territoriales, automatización de correo con IA y herramientas de auditoría.
+            Me enfoco en soluciones completas y funcionales — diseño, backend e
+            integraciones — cuidando la seguridad (las claves nunca van al navegador),
+            el rendimiento y la usabilidad.
           </p>
           <ul class="sobre__list">
-            <li><strong>Backend:</strong> Node.js, Express, APIs REST, SSE</li>
-            <li><strong>Frontend:</strong> HTML, CSS, JavaScript (responsive)</li>
+            <li><strong>Backend:</strong> Node.js, Express, APIs REST, SSE, Cloud Functions</li>
+            <li><strong>Frontend:</strong> HTML, CSS, JavaScript, TypeScript (responsive)</li>
             <li><strong>Nube:</strong> Firebase (Auth, Firestore, Storage, Functions, Hosting)</li>
-            <li><strong>IA:</strong> integración con DeepSeek y modelos por API</li>
-            <li><strong>Extras:</strong> PDF.js, búsqueda BM25, extracción de PDFs</li>
+            <li><strong>IA:</strong> DeepSeek, OpenCode Go y modelos por API</li>
+            <li><strong>Python:</strong> GUI con Tkinter/PySide6, pandas, automatización</li>
+            <li><strong>Datos y mapas:</strong> Chart.js, Leaflet, geocodificación, BM25</li>
           </ul>
         </div>
       </div>

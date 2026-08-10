@@ -4,7 +4,7 @@ Construyo páginas y aplicaciones web completas: diseño, frontend, backend e in
 con inteligencia artificial. Trabajo como freelancer y me enfoco en proyectos funcionales
 y bien terminados, no solo en prototipos.
 
-**→ Visita mi portafolio:** https://juanospina.github.io/pagina-libro/portafolio/
+**→ Visita mi portafolio:** https://darkrypal.github.io/portafolio/
 
 ---
 
@@ -44,7 +44,7 @@ Storage, Functions, Hosting) · PDF.js · HTML/CSS/JS
 
 ## 📫 Contacto
 
-- **Email:** juanospina@example.com
-- **GitHub:** [@juanospina](https://github.com/juanospina)
+- **Email:** ospinarodriguezjuanpablo@gmail.com
+- **GitHub:** [@DarKryPal](https://github.com/DarKryPal)
 
 > ¿Tienes un proyecto en mente? Escríbeme y lo construimos.
